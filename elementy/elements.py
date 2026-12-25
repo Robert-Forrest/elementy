@@ -1940,7 +1940,7 @@ Rubidium = Element(
         "radius_metallic": 2.48,
         "radius_USE": 2.319,
         "volume_miedema": 56.07,
-        "mass": 84.4678,
+        "mass": 85.4678,
         "group": 1,
         "period": 5,
         "block": "s",
